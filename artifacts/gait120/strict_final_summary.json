@@ -1,0 +1,109 @@
+{
+  "protocol": {
+    "train": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+    ],
+    "validation_used_for_hpo": [
+      18,
+      19,
+      20
+    ],
+    "final_test": [
+      14,
+      15,
+      16,
+      17
+    ],
+    "calibration_ratio": 0.3,
+    "test_ratio": 0.7,
+    "seed": 42
+  },
+  "parameters": {
+    "conceptor_aperture": 68.2190320772197,
+    "transfer_mu": 0.12915496650148828,
+    "rc_params": {
+      "n_channels": 12,
+      "n_nodes_per_channel": 90,
+      "eta": 0.9,
+      "gamma": 0.45,
+      "alpha": 0.9,
+      "lambda_reg": 0.01
+    }
+  },
+  "rmse": {
+    "T-C-RC": {
+      "LevelWalking": 5.824487566947937,
+      "SlopeAscent": 6.933386325836182,
+      "SlopeDescent": 8.87406873703003,
+      "StairAscent": 7.153229117393494,
+      "StairDescent": 10.30901038646698
+    },
+    "T-RC": {
+      "LevelWalking": 5.631257891654968,
+      "SlopeAscent": 6.65088427066803,
+      "SlopeDescent": 8.14692497253418,
+      "StairAscent": 7.055530786514282,
+      "StairDescent": 8.4121333360672
+    }
+  },
+  "rmse_std": {
+    "T-C-RC": {
+      "LevelWalking": 0.9014643370374769,
+      "SlopeAscent": 1.5100968027408552,
+      "SlopeDescent": 2.1323854875254007,
+      "StairAscent": 0.8649757086070156,
+      "StairDescent": 2.9150726136794916
+    },
+    "T-RC": {
+      "LevelWalking": 0.5981134878467352,
+      "SlopeAscent": 1.4121686449908304,
+      "SlopeDescent": 1.6783544385679303,
+      "StairAscent": 0.9853192158912819,
+      "StairDescent": 0.7369644652418503
+    }
+  },
+  "r2": {
+    "T-C-RC": {
+      "LevelWalking": 0.8945079743862152,
+      "SlopeAscent": 0.8266276270151138,
+      "SlopeDescent": 0.7541294246912003,
+      "StairAscent": 0.9052299857139587,
+      "StairDescent": 0.8126169145107269
+    },
+    "T-RC": {
+      "LevelWalking": 0.906571164727211,
+      "SlopeAscent": 0.8391798883676529,
+      "SlopeDescent": 0.7933204025030136,
+      "StairAscent": 0.906801849603653,
+      "StairDescent": 0.8772759884595871
+    }
+  },
+  "r2_std": {
+    "T-C-RC": {
+      "LevelWalking": 0.04604525192247668,
+      "SlopeAscent": 0.06440273449637703,
+      "SlopeDescent": 0.12930864080603838,
+      "StairAscent": 0.026394540937868652,
+      "StairDescent": 0.08796130580875923
+    },
+    "T-RC": {
+      "LevelWalking": 0.027987916623760094,
+      "SlopeAscent": 0.05889279526437127,
+      "SlopeDescent": 0.09761538493544439,
+      "StairAscent": 0.03049190800342283,
+      "StairDescent": 0.022437339619860157
+    }
+  }
+}

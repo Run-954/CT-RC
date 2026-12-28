@@ -1,0 +1,36 @@
+# Python artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+build/
+dist/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Generated experiment & figure outputs
+outputs/
+*.log
+
+# Large local datasets & binary checkpoints (never commit)
+Data/
+cache_multi/
+checkpoints/
+*.pt
+*.pth
+*.mat
+*.mot
+*.h5
+
+# IDE & OS
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db

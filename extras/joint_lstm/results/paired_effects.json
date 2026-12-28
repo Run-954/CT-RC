@@ -1,0 +1,8 @@
+{
+  "joint_ft_minus_scene_ft_macro_r2": -0.004159015417099021,
+  "joint_ft_beats_scene_ft_cases": 12,
+  "joint_ft_minus_joint_base_macro_r2": 0.41096327900886537,
+  "joint_ft_beats_joint_base_cases": 18,
+  "joint_ft_minus_ctrc_tuned_macro_r2": 0.01376236975193022,
+  "joint_ft_beats_ctrc_tuned_cases": 15
+}

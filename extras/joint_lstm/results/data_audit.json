@@ -1,0 +1,312 @@
+{
+  "LevelWalking": {
+    "source_cycles": 121,
+    "validation_cycles": 27,
+    "source_lengths": [
+      96,
+      119
+    ],
+    "y_norm": {
+      "y_min": -103.15892028808594,
+      "y_max": -1.3047306537628174
+    },
+    "targets": {
+      "S014": {
+        "ft_cycles": 3,
+        "test_cycles": 7,
+        "ft_cycle_indices": [
+          0,
+          3
+        ],
+        "test_cycle_indices": [
+          3,
+          10
+        ]
+      },
+      "S015": {
+        "ft_cycles": 3,
+        "test_cycles": 7,
+        "ft_cycle_indices": [
+          0,
+          3
+        ],
+        "test_cycle_indices": [
+          3,
+          10
+        ]
+      },
+      "S016": {
+        "ft_cycles": 2,
+        "test_cycles": 6,
+        "ft_cycle_indices": [
+          0,
+          2
+        ],
+        "test_cycle_indices": [
+          2,
+          8
+        ]
+      },
+      "S017": {
+        "ft_cycles": 3,
+        "test_cycles": 6,
+        "ft_cycle_indices": [
+          0,
+          3
+        ],
+        "test_cycle_indices": [
+          3,
+          9
+        ]
+      }
+    }
+  },
+  "SlopeAscent": {
+    "source_cycles": 130,
+    "validation_cycles": 30,
+    "source_lengths": [
+      105,
+      159
+    ],
+    "y_norm": {
+      "y_min": -103.15892028808594,
+      "y_max": -1.3047306537628174
+    },
+    "targets": {
+      "S014": {
+        "ft_cycles": 3,
+        "test_cycles": 7,
+        "ft_cycle_indices": [
+          0,
+          3
+        ],
+        "test_cycle_indices": [
+          3,
+          10
+        ]
+      },
+      "S015": {
+        "ft_cycles": 3,
+        "test_cycles": 7,
+        "ft_cycle_indices": [
+          0,
+          3
+        ],
+        "test_cycle_indices": [
+          3,
+          10
+        ]
+      },
+      "S016": {
+        "ft_cycles": 3,
+        "test_cycles": 7,
+        "ft_cycle_indices": [
+          0,
+          3
+        ],
+        "test_cycle_indices": [
+          3,
+          10
+        ]
+      },
+      "S017": {
+        "ft_cycles": 3,
+        "test_cycles": 7,
+        "ft_cycle_indices": [
+          0,
+          3
+        ],
+        "test_cycle_indices": [
+          3,
+          10
+        ]
+      }
+    }
+  },
+  "SlopeDescent": {
+    "source_cycles": 130,
+    "validation_cycles": 30,
+    "source_lengths": [
+      87,
+      146
+    ],
+    "y_norm": {
+      "y_min": -103.15892028808594,
+      "y_max": -1.3047306537628174
+    },
+    "targets": {
+      "S014": {
+        "ft_cycles": 3,
+        "test_cycles": 7,
+        "ft_cycle_indices": [
+          0,
+          3
+        ],
+        "test_cycle_indices": [
+          3,
+          10
+        ]
+      },
+      "S015": {
+        "ft_cycles": 3,
+        "test_cycles": 7,
+        "ft_cycle_indices": [
+          0,
+          3
+        ],
+        "test_cycle_indices": [
+          3,
+          10
+        ]
+      },
+      "S016": {
+        "ft_cycles": 3,
+        "test_cycles": 7,
+        "ft_cycle_indices": [
+          0,
+          3
+        ],
+        "test_cycle_indices": [
+          3,
+          10
+        ]
+      },
+      "S017": {
+        "ft_cycles": 3,
+        "test_cycles": 7,
+        "ft_cycle_indices": [
+          0,
+          3
+        ],
+        "test_cycle_indices": [
+          3,
+          10
+        ]
+      }
+    }
+  },
+  "StairAscent": {
+    "source_cycles": 130,
+    "validation_cycles": 30,
+    "source_lengths": [
+      73,
+      166
+    ],
+    "y_norm": {
+      "y_min": -103.15892028808594,
+      "y_max": -1.3047306537628174
+    },
+    "targets": {
+      "S014": {
+        "ft_cycles": 3,
+        "test_cycles": 7,
+        "ft_cycle_indices": [
+          0,
+          3
+        ],
+        "test_cycle_indices": [
+          3,
+          10
+        ]
+      },
+      "S015": {
+        "ft_cycles": 3,
+        "test_cycles": 7,
+        "ft_cycle_indices": [
+          0,
+          3
+        ],
+        "test_cycle_indices": [
+          3,
+          10
+        ]
+      },
+      "S016": {
+        "ft_cycles": 3,
+        "test_cycles": 7,
+        "ft_cycle_indices": [
+          0,
+          3
+        ],
+        "test_cycle_indices": [
+          3,
+          10
+        ]
+      },
+      "S017": {
+        "ft_cycles": 3,
+        "test_cycles": 7,
+        "ft_cycle_indices": [
+          0,
+          3
+        ],
+        "test_cycle_indices": [
+          3,
+          10
+        ]
+      }
+    }
+  },
+  "StairDescent": {
+    "source_cycles": 130,
+    "validation_cycles": 30,
+    "source_lengths": [
+      99,
+      162
+    ],
+    "y_norm": {
+      "y_min": -103.15892028808594,
+      "y_max": -1.3047306537628174
+    },
+    "targets": {
+      "S014": {
+        "ft_cycles": 3,
+        "test_cycles": 7,
+        "ft_cycle_indices": [
+          0,
+          3
+        ],
+        "test_cycle_indices": [
+          3,
+          10
+        ]
+      },
+      "S015": {
+        "ft_cycles": 3,
+        "test_cycles": 7,
+        "ft_cycle_indices": [
+          0,
+          3
+        ],
+        "test_cycle_indices": [
+          3,
+          10
+        ]
+      },
+      "S016": {
+        "ft_cycles": 3,
+        "test_cycles": 7,
+        "ft_cycle_indices": [
+          0,
+          3
+        ],
+        "test_cycle_indices": [
+          3,
+          10
+        ]
+      },
+      "S017": {
+        "ft_cycles": 3,
+        "test_cycles": 7,
+        "ft_cycle_indices": [
+          0,
+          3
+        ],
+        "test_cycle_indices": [
+          3,
+          10
+        ]
+      }
+    }
+  }
+}

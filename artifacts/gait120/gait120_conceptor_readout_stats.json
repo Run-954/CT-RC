@@ -1,0 +1,318 @@
+{
+  "D_reservoir": 1080,
+  "aperture": 68.2190320772197,
+  "transfer_mu": 0.12915496650148828,
+  "modes": {
+    "LevelWalking": {
+      "d_eff_trace": 37.56222070613781,
+      "d_eff_pct_of_D": 3.477983398716464,
+      "n_eig_gt_0p5": 36,
+      "n_eig_gt_0p1": 62,
+      "frob_norm": 5.173527226312104
+    },
+    "SlopeAscent": {
+      "d_eff_trace": 45.68836335496758,
+      "d_eff_pct_of_D": 4.23040401434885,
+      "n_eig_gt_0p5": 45,
+      "n_eig_gt_0p1": 71,
+      "frob_norm": 5.860762072063105
+    },
+    "SlopeDescent": {
+      "d_eff_trace": 38.91997283629809,
+      "d_eff_pct_of_D": 3.6037011885461196,
+      "n_eig_gt_0p5": 37,
+      "n_eig_gt_0p1": 65,
+      "frob_norm": 5.255792611473116
+    },
+    "StairAscent": {
+      "d_eff_trace": 45.665470671589006,
+      "d_eff_pct_of_D": 4.228284321443427,
+      "n_eig_gt_0p5": 44,
+      "n_eig_gt_0p1": 73,
+      "frob_norm": 5.840900219479725
+    },
+    "StairDescent": {
+      "d_eff_trace": 44.67232413285218,
+      "d_eff_pct_of_D": 4.1363263085974245,
+      "n_eig_gt_0p5": 45,
+      "n_eig_gt_0p1": 73,
+      "frob_norm": 5.714715224257588
+    }
+  },
+  "d_eff_mean": 42.50167034036893,
+  "d_eff_std": 3.5242900701195192,
+  "d_eff_pct_mean": 3.935339846330457,
+  "d_eff_pooled": 46.27370353050823,
+  "d_eff_sum_5modes": 212.50835170184467,
+  "subspace_compression_ratio_pooled_over_sum": 0.2177500468096029,
+  "pairwise_frob_cos_matrix": {
+    "LevelWalking": {
+      "LevelWalking": 1.0,
+      "SlopeAscent": 0.952,
+      "SlopeDescent": 0.9611,
+      "StairAscent": 0.9528,
+      "StairDescent": 0.9508
+    },
+    "SlopeAscent": {
+      "LevelWalking": 0.952,
+      "SlopeAscent": 1.0,
+      "SlopeDescent": 0.9516,
+      "StairAscent": 0.9905,
+      "StairDescent": 0.9594
+    },
+    "SlopeDescent": {
+      "LevelWalking": 0.9611,
+      "SlopeAscent": 0.9516,
+      "SlopeDescent": 1.0,
+      "StairAscent": 0.957,
+      "StairDescent": 0.9739
+    },
+    "StairAscent": {
+      "LevelWalking": 0.9528,
+      "SlopeAscent": 0.9905,
+      "SlopeDescent": 0.957,
+      "StairAscent": 1.0,
+      "StairDescent": 0.9647
+    },
+    "StairDescent": {
+      "LevelWalking": 0.9508,
+      "SlopeAscent": 0.9594,
+      "SlopeDescent": 0.9739,
+      "StairAscent": 0.9647,
+      "StairDescent": 1.0
+    }
+  },
+  "pairwise_frob_cos_offdiag": {
+    "mean": 0.9613981437378613,
+    "std": 0.011863748647709973,
+    "min": [
+      "LevelWalking",
+      "StairDescent",
+      0.9508252276962572
+    ],
+    "max": [
+      "SlopeAscent",
+      "StairAscent",
+      0.99054672380105
+    ]
+  },
+  "readout_transfer_summary": {
+    "n_adaptations": 20,
+    "cos_w_mean": 0.9999440226731471,
+    "cos_w_std": 4.874904231123568e-05,
+    "rel_l2_w_mean": 0.009816837119875969,
+    "rel_l2_w_std": 0.003949544530674587,
+    "out_corr_mean": 0.865526699976013,
+    "rmse_src_macro_deg": 13.045157313346863,
+    "rmse_tgt_macro_deg": 7.818836426734924,
+    "per_scene_tgt_rmse_deg": {
+      "LevelWalking": 5.824487566947937,
+      "SlopeAscent": 6.933386325836182,
+      "SlopeDescent": 8.87406873703003,
+      "StairAscent": 7.153229117393494,
+      "StairDescent": 10.30901038646698
+    }
+  },
+  "transfer_rows": [
+    {
+      "scene": "LevelWalking",
+      "subject": "S014",
+      "cos_w": 0.9999897483901315,
+      "rel_l2_w": 0.0045280496833356105,
+      "delta_b": 0.11072809100655434,
+      "out_corr_src_vs_tgt": 0.8483188046981226,
+      "rmse_src_deg": 9.63622760772705,
+      "rmse_tgt_deg": 6.771758556365967
+    },
+    {
+      "scene": "LevelWalking",
+      "subject": "S015",
+      "cos_w": 0.9999567809129083,
+      "rel_l2_w": 0.009297954775174118,
+      "delta_b": 0.06341883713286811,
+      "out_corr_src_vs_tgt": 0.8756017113107287,
+      "rmse_src_deg": 15.2740478515625,
+      "rmse_tgt_deg": 5.151643753051758
+    },
+    {
+      "scene": "LevelWalking",
+      "subject": "S016",
+      "cos_w": 0.9999799698601538,
+      "rel_l2_w": 0.006329288217567266,
+      "delta_b": 0.10009607727686687,
+      "out_corr_src_vs_tgt": 0.7874933049386791,
+      "rmse_src_deg": 8.657084465026855,
+      "rmse_tgt_deg": 6.652379035949707
+    },
+    {
+      "scene": "LevelWalking",
+      "subject": "S017",
+      "cos_w": 0.9999790542296929,
+      "rel_l2_w": 0.006472437357781208,
+      "delta_b": 0.13481206923852596,
+      "out_corr_src_vs_tgt": 0.9609347081739193,
+      "rmse_src_deg": 12.787505149841309,
+      "rmse_tgt_deg": 4.722168922424316
+    },
+    {
+      "scene": "SlopeAscent",
+      "subject": "S014",
+      "cos_w": 0.999986102118685,
+      "rel_l2_w": 0.005272150816958846,
+      "delta_b": 0.14017538588599388,
+      "out_corr_src_vs_tgt": 0.9396375036644333,
+      "rmse_src_deg": 7.553676128387451,
+      "rmse_tgt_deg": 4.909647464752197
+    },
+    {
+      "scene": "SlopeAscent",
+      "subject": "S015",
+      "cos_w": 0.9999720398290507,
+      "rel_l2_w": 0.007477976987117259,
+      "delta_b": 0.07039322231531642,
+      "out_corr_src_vs_tgt": 0.7663813373547743,
+      "rmse_src_deg": 15.114327430725098,
+      "rmse_tgt_deg": 8.512313842773438
+    },
+    {
+      "scene": "SlopeAscent",
+      "subject": "S016",
+      "cos_w": 0.9999550764943231,
+      "rel_l2_w": 0.009478659898792405,
+      "delta_b": 0.02945999862488813,
+      "out_corr_src_vs_tgt": 0.9262812720768107,
+      "rmse_src_deg": 9.59416675567627,
+      "rmse_tgt_deg": 6.0525898933410645
+    },
+    {
+      "scene": "SlopeAscent",
+      "subject": "S017",
+      "cos_w": 0.9999669865977941,
+      "rel_l2_w": 0.008125622288898963,
+      "delta_b": 0.0040672255361526855,
+      "out_corr_src_vs_tgt": 0.8140110056853732,
+      "rmse_src_deg": 11.707956314086914,
+      "rmse_tgt_deg": 8.258994102478027
+    },
+    {
+      "scene": "SlopeDescent",
+      "subject": "S014",
+      "cos_w": 0.9999513539465334,
+      "rel_l2_w": 0.009864502411452489,
+      "delta_b": 0.002505791344330377,
+      "out_corr_src_vs_tgt": 0.956951657952628,
+      "rmse_src_deg": 10.113032341003418,
+      "rmse_tgt_deg": 8.764284133911133
+    },
+    {
+      "scene": "SlopeDescent",
+      "subject": "S015",
+      "cos_w": 0.9999143565124883,
+      "rel_l2_w": 0.013089427871456928,
+      "delta_b": 0.052314501628965115,
+      "out_corr_src_vs_tgt": 0.9181959206668949,
+      "rmse_src_deg": 14.239749908447266,
+      "rmse_tgt_deg": 8.218408584594727
+    },
+    {
+      "scene": "SlopeDescent",
+      "subject": "S016",
+      "cos_w": 0.9999568858390819,
+      "rel_l2_w": 0.009286869616606047,
+      "delta_b": 0.038506168040213784,
+      "out_corr_src_vs_tgt": 0.9577285293295362,
+      "rmse_src_deg": 9.729639053344727,
+      "rmse_tgt_deg": 6.302694320678711
+    },
+    {
+      "scene": "SlopeDescent",
+      "subject": "S017",
+      "cos_w": 0.9999146827805732,
+      "rel_l2_w": 0.013063576102319055,
+      "delta_b": 0.048598756530928044,
+      "out_corr_src_vs_tgt": 0.7072942803121907,
+      "rmse_src_deg": 17.566438674926758,
+      "rmse_tgt_deg": 12.210887908935547
+    },
+    {
+      "scene": "StairAscent",
+      "subject": "S014",
+      "cos_w": 0.9999805767755202,
+      "rel_l2_w": 0.006232789585926923,
+      "delta_b": 0.19078422861033284,
+      "out_corr_src_vs_tgt": 0.943944342132935,
+      "rmse_src_deg": 10.799478530883789,
+      "rmse_tgt_deg": 6.3141303062438965
+    },
+    {
+      "scene": "StairAscent",
+      "subject": "S015",
+      "cos_w": 0.9999680129642046,
+      "rel_l2_w": 0.007998597657421351,
+      "delta_b": 0.13558848665487255,
+      "out_corr_src_vs_tgt": 0.9586354304123601,
+      "rmse_src_deg": 14.797033309936523,
+      "rmse_tgt_deg": 6.458850383758545
+    },
+    {
+      "scene": "StairAscent",
+      "subject": "S016",
+      "cos_w": 0.9999773962072805,
+      "rel_l2_w": 0.006723642126737177,
+      "delta_b": 0.11956197672712987,
+      "out_corr_src_vs_tgt": 0.9511967361274525,
+      "rmse_src_deg": 8.623723983764648,
+      "rmse_tgt_deg": 7.358404636383057
+    },
+    {
+      "scene": "StairAscent",
+      "subject": "S017",
+      "cos_w": 0.9999415835849066,
+      "rel_l2_w": 0.010808843995691552,
+      "delta_b": 0.09252425283693,
+      "out_corr_src_vs_tgt": 0.7998159317777584,
+      "rmse_src_deg": 16.81959342956543,
+      "rmse_tgt_deg": 8.481531143188477
+    },
+    {
+      "scene": "StairDescent",
+      "subject": "S014",
+      "cos_w": 0.9999242354775829,
+      "rel_l2_w": 0.012309933697836232,
+      "delta_b": 0.13260726651539634,
+      "out_corr_src_vs_tgt": 0.8403406303421567,
+      "rmse_src_deg": 13.34254264831543,
+      "rmse_tgt_deg": 8.80528450012207
+    },
+    {
+      "scene": "StairDescent",
+      "subject": "S015",
+      "cos_w": 0.999867619570729,
+      "rel_l2_w": 0.016273926920875946,
+      "delta_b": 0.08005497365168934,
+      "out_corr_src_vs_tgt": 0.9117081359890371,
+      "rmse_src_deg": 16.121095657348633,
+      "rmse_tgt_deg": 9.668410301208496
+    },
+    {
+      "scene": "StairDescent",
+      "subject": "S016",
+      "cos_w": 0.9999206558824887,
+      "rel_l2_w": 0.01259815776897194,
+      "delta_b": 0.0061567519702906415,
+      "out_corr_src_vs_tgt": 0.8885809041025888,
+      "rmse_src_deg": 13.736270904541016,
+      "rmse_tgt_deg": 7.571976184844971
+    },
+    {
+      "scene": "StairDescent",
+      "subject": "S017",
+      "cos_w": 0.9997773354888159,
+      "rel_l2_w": 0.02110433461659803,
+      "delta_b": 0.007117277171135972,
+      "out_corr_src_vs_tgt": 0.5574818524718815,
+      "rmse_src_deg": 24.689556121826172,
+      "rmse_tgt_deg": 15.190370559692383
+    }
+  ]
+}

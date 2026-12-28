@@ -1,0 +1,380 @@
+[
+  {
+    "stage": "LevelWalking_S014",
+    "epochs_completed": 400,
+    "best_epoch": 400,
+    "train_time_sec": 4.946668199962005,
+    "params": {
+      "input_size": 12,
+      "hidden_size": 128,
+      "num_layers": 2,
+      "output_size": 1,
+      "batch_size": 16,
+      "learning_rate": 0.001,
+      "epochs": 400,
+      "patience": 40,
+      "val_ratio": 0.2
+    },
+    "selection_source": "same adaptation data as fit (legacy protocol)"
+  },
+  {
+    "stage": "LevelWalking_S015",
+    "epochs_completed": 400,
+    "best_epoch": 400,
+    "train_time_sec": 6.023475099937059,
+    "params": {
+      "input_size": 12,
+      "hidden_size": 128,
+      "num_layers": 2,
+      "output_size": 1,
+      "batch_size": 16,
+      "learning_rate": 0.001,
+      "epochs": 400,
+      "patience": 40,
+      "val_ratio": 0.2
+    },
+    "selection_source": "same adaptation data as fit (legacy protocol)"
+  },
+  {
+    "stage": "LevelWalking_S016",
+    "epochs_completed": 400,
+    "best_epoch": 378,
+    "train_time_sec": 6.780551000032574,
+    "params": {
+      "input_size": 12,
+      "hidden_size": 128,
+      "num_layers": 2,
+      "output_size": 1,
+      "batch_size": 16,
+      "learning_rate": 0.001,
+      "epochs": 400,
+      "patience": 40,
+      "val_ratio": 0.2
+    },
+    "selection_source": "same adaptation data as fit (legacy protocol)"
+  },
+  {
+    "stage": "LevelWalking_S017",
+    "epochs_completed": 400,
+    "best_epoch": 374,
+    "train_time_sec": 7.485456299968064,
+    "params": {
+      "input_size": 12,
+      "hidden_size": 128,
+      "num_layers": 2,
+      "output_size": 1,
+      "batch_size": 16,
+      "learning_rate": 0.001,
+      "epochs": 400,
+      "patience": 40,
+      "val_ratio": 0.2
+    },
+    "selection_source": "same adaptation data as fit (legacy protocol)"
+  },
+  {
+    "stage": "pretrain",
+    "epochs_completed": 62,
+    "best_epoch": 22,
+    "train_time_sec": 9.464354299940169,
+    "params": {
+      "input_size": 12,
+      "hidden_size": 128,
+      "num_layers": 2,
+      "output_size": 1,
+      "batch_size": 16,
+      "learning_rate": 0.001,
+      "epochs": 400,
+      "patience": 40,
+      "val_ratio": 0.2
+    },
+    "selection_source": "source validation subjects"
+  },
+  {
+    "stage": "SlopeAscent_S014",
+    "epochs_completed": 400,
+    "best_epoch": 396,
+    "train_time_sec": 6.6432128000305966,
+    "params": {
+      "input_size": 12,
+      "hidden_size": 128,
+      "num_layers": 2,
+      "output_size": 1,
+      "batch_size": 16,
+      "learning_rate": 0.001,
+      "epochs": 400,
+      "patience": 40,
+      "val_ratio": 0.2
+    },
+    "selection_source": "same adaptation data as fit (legacy protocol)"
+  },
+  {
+    "stage": "SlopeAscent_S015",
+    "epochs_completed": 400,
+    "best_epoch": 379,
+    "train_time_sec": 6.087338000070304,
+    "params": {
+      "input_size": 12,
+      "hidden_size": 128,
+      "num_layers": 2,
+      "output_size": 1,
+      "batch_size": 16,
+      "learning_rate": 0.001,
+      "epochs": 400,
+      "patience": 40,
+      "val_ratio": 0.2
+    },
+    "selection_source": "same adaptation data as fit (legacy protocol)"
+  },
+  {
+    "stage": "SlopeAscent_S016",
+    "epochs_completed": 247,
+    "best_epoch": 207,
+    "train_time_sec": 4.101856499910355,
+    "params": {
+      "input_size": 12,
+      "hidden_size": 128,
+      "num_layers": 2,
+      "output_size": 1,
+      "batch_size": 16,
+      "learning_rate": 0.001,
+      "epochs": 400,
+      "patience": 40,
+      "val_ratio": 0.2
+    },
+    "selection_source": "same adaptation data as fit (legacy protocol)"
+  },
+  {
+    "stage": "SlopeAscent_S017",
+    "epochs_completed": 400,
+    "best_epoch": 386,
+    "train_time_sec": 5.433038000017405,
+    "params": {
+      "input_size": 12,
+      "hidden_size": 128,
+      "num_layers": 2,
+      "output_size": 1,
+      "batch_size": 16,
+      "learning_rate": 0.001,
+      "epochs": 400,
+      "patience": 40,
+      "val_ratio": 0.2
+    },
+    "selection_source": "same adaptation data as fit (legacy protocol)"
+  },
+  {
+    "stage": "SlopeDescent_S014",
+    "epochs_completed": 136,
+    "best_epoch": 96,
+    "train_time_sec": 1.986085099983029,
+    "params": {
+      "input_size": 12,
+      "hidden_size": 128,
+      "num_layers": 2,
+      "output_size": 1,
+      "batch_size": 16,
+      "learning_rate": 0.001,
+      "epochs": 400,
+      "patience": 40,
+      "val_ratio": 0.2
+    },
+    "selection_source": "same adaptation data as fit (legacy protocol)"
+  },
+  {
+    "stage": "SlopeDescent_S015",
+    "epochs_completed": 400,
+    "best_epoch": 372,
+    "train_time_sec": 6.720286400057375,
+    "params": {
+      "input_size": 12,
+      "hidden_size": 128,
+      "num_layers": 2,
+      "output_size": 1,
+      "batch_size": 16,
+      "learning_rate": 0.001,
+      "epochs": 400,
+      "patience": 40,
+      "val_ratio": 0.2
+    },
+    "selection_source": "same adaptation data as fit (legacy protocol)"
+  },
+  {
+    "stage": "SlopeDescent_S016",
+    "epochs_completed": 400,
+    "best_epoch": 398,
+    "train_time_sec": 6.5800614999607205,
+    "params": {
+      "input_size": 12,
+      "hidden_size": 128,
+      "num_layers": 2,
+      "output_size": 1,
+      "batch_size": 16,
+      "learning_rate": 0.001,
+      "epochs": 400,
+      "patience": 40,
+      "val_ratio": 0.2
+    },
+    "selection_source": "same adaptation data as fit (legacy protocol)"
+  },
+  {
+    "stage": "SlopeDescent_S017",
+    "epochs_completed": 400,
+    "best_epoch": 398,
+    "train_time_sec": 6.578437700052746,
+    "params": {
+      "input_size": 12,
+      "hidden_size": 128,
+      "num_layers": 2,
+      "output_size": 1,
+      "batch_size": 16,
+      "learning_rate": 0.001,
+      "epochs": 400,
+      "patience": 40,
+      "val_ratio": 0.2
+    },
+    "selection_source": "same adaptation data as fit (legacy protocol)"
+  },
+  {
+    "stage": "StairAscent_S014",
+    "epochs_completed": 400,
+    "best_epoch": 400,
+    "train_time_sec": 7.174674900015816,
+    "params": {
+      "input_size": 12,
+      "hidden_size": 128,
+      "num_layers": 2,
+      "output_size": 1,
+      "batch_size": 16,
+      "learning_rate": 0.001,
+      "epochs": 400,
+      "patience": 40,
+      "val_ratio": 0.2
+    },
+    "selection_source": "same adaptation data as fit (legacy protocol)"
+  },
+  {
+    "stage": "StairAscent_S015",
+    "epochs_completed": 400,
+    "best_epoch": 389,
+    "train_time_sec": 6.793673199950717,
+    "params": {
+      "input_size": 12,
+      "hidden_size": 128,
+      "num_layers": 2,
+      "output_size": 1,
+      "batch_size": 16,
+      "learning_rate": 0.001,
+      "epochs": 400,
+      "patience": 40,
+      "val_ratio": 0.2
+    },
+    "selection_source": "same adaptation data as fit (legacy protocol)"
+  },
+  {
+    "stage": "StairAscent_S016",
+    "epochs_completed": 400,
+    "best_epoch": 383,
+    "train_time_sec": 7.738869299995713,
+    "params": {
+      "input_size": 12,
+      "hidden_size": 128,
+      "num_layers": 2,
+      "output_size": 1,
+      "batch_size": 16,
+      "learning_rate": 0.001,
+      "epochs": 400,
+      "patience": 40,
+      "val_ratio": 0.2
+    },
+    "selection_source": "same adaptation data as fit (legacy protocol)"
+  },
+  {
+    "stage": "StairAscent_S017",
+    "epochs_completed": 400,
+    "best_epoch": 399,
+    "train_time_sec": 6.223186000017449,
+    "params": {
+      "input_size": 12,
+      "hidden_size": 128,
+      "num_layers": 2,
+      "output_size": 1,
+      "batch_size": 16,
+      "learning_rate": 0.001,
+      "epochs": 400,
+      "patience": 40,
+      "val_ratio": 0.2
+    },
+    "selection_source": "same adaptation data as fit (legacy protocol)"
+  },
+  {
+    "stage": "StairDescent_S014",
+    "epochs_completed": 400,
+    "best_epoch": 399,
+    "train_time_sec": 5.39508940000087,
+    "params": {
+      "input_size": 12,
+      "hidden_size": 128,
+      "num_layers": 2,
+      "output_size": 1,
+      "batch_size": 16,
+      "learning_rate": 0.001,
+      "epochs": 400,
+      "patience": 40,
+      "val_ratio": 0.2
+    },
+    "selection_source": "same adaptation data as fit (legacy protocol)"
+  },
+  {
+    "stage": "StairDescent_S015",
+    "epochs_completed": 370,
+    "best_epoch": 330,
+    "train_time_sec": 5.557736000046134,
+    "params": {
+      "input_size": 12,
+      "hidden_size": 128,
+      "num_layers": 2,
+      "output_size": 1,
+      "batch_size": 16,
+      "learning_rate": 0.001,
+      "epochs": 400,
+      "patience": 40,
+      "val_ratio": 0.2
+    },
+    "selection_source": "same adaptation data as fit (legacy protocol)"
+  },
+  {
+    "stage": "StairDescent_S016",
+    "epochs_completed": 400,
+    "best_epoch": 400,
+    "train_time_sec": 6.592515200027265,
+    "params": {
+      "input_size": 12,
+      "hidden_size": 128,
+      "num_layers": 2,
+      "output_size": 1,
+      "batch_size": 16,
+      "learning_rate": 0.001,
+      "epochs": 400,
+      "patience": 40,
+      "val_ratio": 0.2
+    },
+    "selection_source": "same adaptation data as fit (legacy protocol)"
+  },
+  {
+    "stage": "StairDescent_S017",
+    "epochs_completed": 400,
+    "best_epoch": 392,
+    "train_time_sec": 7.386719800066203,
+    "params": {
+      "input_size": 12,
+      "hidden_size": 128,
+      "num_layers": 2,
+      "output_size": 1,
+      "batch_size": 16,
+      "learning_rate": 0.001,
+      "epochs": 400,
+      "patience": 40,
+      "val_ratio": 0.2
+    },
+    "selection_source": "same adaptation data as fit (legacy protocol)"
+  }
+]

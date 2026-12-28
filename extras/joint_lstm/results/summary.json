@@ -1,0 +1,72 @@
+[
+  {
+    "scene": "LevelWalking",
+    "model": "Joint-LSTM",
+    "n_subjects": 4,
+    "R2": 0.47992296516895294,
+    "RMSE": 13.12754762172699
+  },
+  {
+    "scene": "SlopeAscent",
+    "model": "Joint-LSTM",
+    "n_subjects": 4,
+    "R2": 0.40970078110694885,
+    "RMSE": 13.006816625595093
+  },
+  {
+    "scene": "SlopeDescent",
+    "model": "Joint-LSTM",
+    "n_subjects": 4,
+    "R2": 0.35051971673965454,
+    "RMSE": 14.464918613433838
+  },
+  {
+    "scene": "StairAscent",
+    "model": "Joint-LSTM",
+    "n_subjects": 4,
+    "R2": 0.5056318193674088,
+    "RMSE": 16.570705890655518
+  },
+  {
+    "scene": "StairDescent",
+    "model": "Joint-LSTM",
+    "n_subjects": 4,
+    "R2": 0.4613320976495743,
+    "RMSE": 17.44060969352722
+  },
+  {
+    "scene": "LevelWalking",
+    "model": "Joint-LSTM-FT",
+    "n_subjects": 4,
+    "R2": 0.823485791683197,
+    "RMSE": 7.066937685012817
+  },
+  {
+    "scene": "SlopeAscent",
+    "model": "Joint-LSTM-FT",
+    "n_subjects": 4,
+    "R2": 0.7144811153411865,
+    "RMSE": 7.900038719177246
+  },
+  {
+    "scene": "SlopeDescent",
+    "model": "Joint-LSTM-FT",
+    "n_subjects": 4,
+    "R2": 0.8639512062072754,
+    "RMSE": 6.459016799926758
+  },
+  {
+    "scene": "StairAscent",
+    "model": "Joint-LSTM-FT",
+    "n_subjects": 4,
+    "R2": 0.9370842427015305,
+    "RMSE": 5.7883851528167725
+  },
+  {
+    "scene": "StairDescent",
+    "model": "Joint-LSTM-FT",
+    "n_subjects": 4,
+    "R2": 0.9229214191436768,
+    "RMSE": 6.717133402824402
+  }
+]

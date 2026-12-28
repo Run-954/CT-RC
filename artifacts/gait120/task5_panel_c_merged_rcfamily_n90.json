@@ -1,0 +1,185 @@
+{
+  "panel": "c",
+  "title": "TC-RC vs T-RC vs RC",
+  "models": [
+    "T-C-RC",
+    "T-RC",
+    "RC"
+  ],
+  "data": {
+    "T-C-RC": {
+      "LevelWalking": {
+        "RMSE_mean": 5.716140270233154,
+        "RMSE_std": 0.8856936212250444,
+        "R2_mean": 0.8982058763504028,
+        "R2_std": 0.044768294417202675
+      },
+      "SlopeAscent": {
+        "RMSE_mean": 8.797804117202759,
+        "RMSE_std": 1.226085738393822,
+        "R2_mean": 0.7262871563434601,
+        "R2_std": 0.06863871574698222
+      },
+      "SlopeDescent": {
+        "RMSE_mean": 11.553902626037598,
+        "RMSE_std": 2.975094971818158,
+        "R2_mean": 0.5806562155485153,
+        "R2_std": 0.2337909113151533
+      },
+      "StairAscent": {
+        "RMSE_mean": 7.704473972320557,
+        "RMSE_std": 1.1341975133063333,
+        "R2_mean": 0.8914162069559097,
+        "R2_std": 0.026068931087020058
+      },
+      "StairDescent": {
+        "RMSE_mean": 15.47279167175293,
+        "RMSE_std": 6.393882034027214,
+        "R2_mean": 0.548665314912796,
+        "R2_std": 0.3265328638138597
+      }
+    },
+    "T-RC": {
+      "LevelWalking": {
+        "RMSE_mean": 5.662589907646179,
+        "RMSE_std": 0.5828291453679282,
+        "R2_mean": 0.904502272605896,
+        "R2_std": 0.03140645766047667
+      },
+      "SlopeAscent": {
+        "RMSE_mean": 7.488818049430847,
+        "RMSE_std": 1.4401106586308918,
+        "R2_mean": 0.7957787066698074,
+        "R2_std": 0.07916080065223771
+      },
+      "SlopeDescent": {
+        "RMSE_mean": 9.590956091880798,
+        "RMSE_std": 2.383941749325662,
+        "R2_mean": 0.7068438231945038,
+        "R2_std": 0.15825888870572138
+      },
+      "StairAscent": {
+        "RMSE_mean": 7.376359343528748,
+        "RMSE_std": 1.14144829490297,
+        "R2_mean": 0.898800253868103,
+        "R2_std": 0.03196041324210846
+      },
+      "StairDescent": {
+        "RMSE_mean": 9.819896340370178,
+        "RMSE_std": 1.4970425089976929,
+        "R2_mean": 0.827693521976471,
+        "R2_std": 0.06068940935883051
+      }
+    },
+    "RC": {
+      "LevelWalking": {
+        "RMSE_mean": 11.629617691040039,
+        "RMSE_std": 4.040198775700264,
+        "R2_mean": 0.6098094880580902,
+        "R2_std": 0.19269648682442136
+      },
+      "SlopeAscent": {
+        "RMSE_mean": 9.68239939212799,
+        "RMSE_std": 2.8426922115787434,
+        "R2_mean": 0.6617167890071869,
+        "R2_std": 0.17312648623344742
+      },
+      "SlopeDescent": {
+        "RMSE_mean": 13.759668111801147,
+        "RMSE_std": 3.49614035192564,
+        "R2_mean": 0.41525036096572876,
+        "R2_std": 0.2732682326603791
+      },
+      "StairAscent": {
+        "RMSE_mean": 9.906710028648376,
+        "RMSE_std": 1.774460997442419,
+        "R2_mean": 0.8184506297111511,
+        "R2_std": 0.05554216322976061
+      },
+      "StairDescent": {
+        "RMSE_mean": 17.095693826675415,
+        "RMSE_std": 3.8727623439573367,
+        "R2_mean": 0.4916040152311325,
+        "R2_std": 0.17248274908629466
+      }
+    }
+  },
+  "source": "merged_rcfamily_n90",
+  "config": {
+    "aligned_config": true,
+    "aligned_profile": "full_abcd",
+    "train_subjects": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      12,
+      13
+    ],
+    "val_subjects": [
+      18,
+      19,
+      20
+    ],
+    "test_subjects": [
+      14,
+      15,
+      16,
+      17
+    ],
+    "eval_modes": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "pretrain_modes": [
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "ft_ratio": 0.3,
+    "subjectwise_train_ratio": 0.7,
+    "skip_initial": 50,
+    "random_seed": 42,
+    "device": "cuda",
+    "rc_params": {
+      "n_channels": 12,
+      "n_nodes_per_channel": 100,
+      "eta": 0.9,
+      "gamma": 0.45,
+      "alpha": 0.9,
+      "lambda_reg": 0.01
+    },
+    "conceptor_aperture": 25.0,
+    "transfer_mu": 0.01,
+    "y_norm": {
+      "y_min": -103.15892028808594,
+      "y_max": -1.3047306537628174
+    },
+    "save_models": true,
+    "model_granularity": "full",
+    "merged_from": {
+      "base_run_dir": "D:\\Projects\\Gait120\\results_final\\task3_to_6_aligned_full",
+      "patch_run_dir": "D:\\Projects\\Gait120\\results_final\\task3_to_6_aligned_rcfamily_n90_patch"
+    },
+    "rc_family_override": {
+      "n_channels": 12,
+      "n_nodes_per_channel": 90,
+      "eta": 0.9,
+      "gamma": 0.45,
+      "alpha": 0.9,
+      "lambda_reg": 0.01
+    }
+  }
+}

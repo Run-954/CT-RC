@@ -1,0 +1,9 @@
+{
+  "commit": "3dc665e7112d5c5b2f8e38c0ea1e9569da525277",
+  "dirty": true,
+  "status": " M pipeline_final/models/wrappers.py\n?? References/\n?? configs/\n?? debug_lstm_ft_count.py\n?? debug_mode_data.py\n?? debug_sample_count.py\n?? experiments/\n?? experiments_review/\n?? main_LSTM_finetune.py\n?? main_LSTM_pretrain.py\n?? models/\n?? models_Informer/\n?? pipeline/\n?? pipeline_ablation/\n?? pipeline_final/scripts/plot_ppt_slide2_figures.py\n?? pipeline_final/tasks/run_joint_lstm.py\n?? tmp_fig5.png\n?? utils/\n",
+  "torch": "2.5.1+cu124",
+  "numpy": "1.26.4",
+  "cuda": true,
+  "device": "NVIDIA GeForce RTX 4060 Laptop GPU"
+}

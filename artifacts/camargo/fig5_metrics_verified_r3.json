@@ -1,0 +1,48 @@
+{
+  "protocol": "100 Hz Gait120-aligned zero-retuning (alpha=0.9, theta=0.8, N=90, ap=68.22, lambda_src=1e-3, mu=0.129, tau=0.001, rho=0.02); predictions linearly interpolated to 200 Hz evaluation grid; archived LSTM-FT untouched",
+  "switch_idx": 1215,
+  "window_samples_at_200hz": 20,
+  "sample_rate_eval_hz": 200.0,
+  "y_range_deg": 89.22774314880371,
+  "models": {
+    "TDR": {
+      "overall_RMSE_deg": 7.56707573269979,
+      "overall_R2": 0.8703672100772252,
+      "pre_RMSE_deg": 9.553186862026791,
+      "post_RMSE_deg": 6.852548410519075,
+      "boundary_pm20_RMSE_deg": 5.690653125685864,
+      "boundary_jump_deg": 7.329904963343377,
+      "local_smoothness_deg": 0.7738346728723476,
+      "rms_jerk_pm20_deg_s3": 24909884.058370244,
+      "rms_jerk_pm50_deg_s3": 15600427.247173417
+    },
+    "LSTM-FT": {
+      "overall_RMSE_deg": 5.847463607788086,
+      "overall_R2": 0.9225905910134315,
+      "pre_RMSE_deg": 7.576472282409668,
+      "post_RMSE_deg": 5.211516380310059,
+      "boundary_pm20_RMSE_deg": 5.751232624053955,
+      "boundary_jump_deg": 12.83199065072196,
+      "local_smoothness_deg": 1.3592476333890642,
+      "rms_jerk_pm20_deg_s3": 73695810.28571428,
+      "rms_jerk_pm50_deg_s3": 46256124.571428575
+    },
+    "CT-RC": {
+      "overall_RMSE_deg": 7.015007233432913,
+      "overall_R2": 0.8885923654324234,
+      "pre_RMSE_deg": 7.442171551910257,
+      "post_RMSE_deg": 6.880338123853512,
+      "boundary_pm20_RMSE_deg": 7.5784479506762,
+      "boundary_jump_deg": 0.460056375166526,
+      "local_smoothness_deg": 0.34648613292556846,
+      "rms_jerk_pm20_deg_s3": 864130.5818317728,
+      "rms_jerk_pm50_deg_s3": 791843.4356812907
+    }
+  },
+  "reductions_pct": {
+    "jump_vs_TDR": 93.72356971246894,
+    "jump_vs_LSTM_FT": 96.41477002525215,
+    "rms_jerk_pm20_vs_TDR": 96.53097308760292,
+    "rms_jerk_pm20_vs_LSTM_FT": 98.8274359444837
+  }
+}

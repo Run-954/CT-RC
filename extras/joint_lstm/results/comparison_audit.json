@@ -1,0 +1,568 @@
+{
+  "verified_prediction_pairs": 80,
+  "pairs": [
+    {
+      "source": "historical",
+      "scene": "LevelWalking",
+      "subject": "S014",
+      "model": "T-C-RC",
+      "max_abs_target_difference": 0.0
+    },
+    {
+      "source": "historical",
+      "scene": "LevelWalking",
+      "subject": "S014",
+      "model": "LSTM",
+      "max_abs_target_difference": 0.0
+    },
+    {
+      "source": "historical",
+      "scene": "LevelWalking",
+      "subject": "S014",
+      "model": "LSTM-FT",
+      "max_abs_target_difference": 0.0
+    },
+    {
+      "source": "strict",
+      "scene": "LevelWalking",
+      "subject": "S014",
+      "model": "T-C-RC",
+      "max_abs_target_difference": 0.0
+    },
+    {
+      "source": "historical",
+      "scene": "LevelWalking",
+      "subject": "S015",
+      "model": "T-C-RC",
+      "max_abs_target_difference": 0.0
+    },
+    {
+      "source": "historical",
+      "scene": "LevelWalking",
+      "subject": "S015",
+      "model": "LSTM",
+      "max_abs_target_difference": 0.0
+    },
+    {
+      "source": "historical",
+      "scene": "LevelWalking",
+      "subject": "S015",
+      "model": "LSTM-FT",
+      "max_abs_target_difference": 0.0
+    },
+    {
+      "source": "strict",
+      "scene": "LevelWalking",
+      "subject": "S015",
+      "model": "T-C-RC",
+      "max_abs_target_difference": 0.0
+    },
+    {
+      "source": "historical",
+      "scene": "LevelWalking",
+      "subject": "S016",
+      "model": "T-C-RC",
+      "max_abs_target_difference": 0.0
+    },
+    {
+      "source": "historical",
+      "scene": "LevelWalking",
+      "subject": "S016",
+      "model": "LSTM",
+      "max_abs_target_difference": 0.0
+    },
+    {
+      "source": "historical",
+      "scene": "LevelWalking",
+      "subject": "S016",
+      "model": "LSTM-FT",
+      "max_abs_target_difference": 0.0
+    },
+    {
+      "source": "strict",
+      "scene": "LevelWalking",
+      "subject": "S016",
+      "model": "T-C-RC",
+      "max_abs_target_difference": 0.0
+    },
+    {
+      "source": "historical",
+      "scene": "LevelWalking",
+      "subject": "S017",
+      "model": "T-C-RC",
+      "max_abs_target_difference": 0.0
+    },
+    {
+      "source": "historical",
+      "scene": "LevelWalking",
+      "subject": "S017",
+      "model": "LSTM",
+      "max_abs_target_difference": 0.0
+    },
+    {
+      "source": "historical",
+      "scene": "LevelWalking",
+      "subject": "S017",
+      "model": "LSTM-FT",
+      "max_abs_target_difference": 0.0
+    },
+    {
+      "source": "strict",
+      "scene": "LevelWalking",
+      "subject": "S017",
+      "model": "T-C-RC",
+      "max_abs_target_difference": 0.0
+    },
+    {
+      "source": "historical",
+      "scene": "SlopeAscent",
+      "subject": "S014",
+      "model": "T-C-RC",
+      "max_abs_target_difference": 0.0
+    },
+    {
+      "source": "historical",
+      "scene": "SlopeAscent",
+      "subject": "S014",
+      "model": "LSTM",
+      "max_abs_target_difference": 0.0
+    },
+    {
+      "source": "historical",
+      "scene": "SlopeAscent",
+      "subject": "S014",
+      "model": "LSTM-FT",
+      "max_abs_target_difference": 0.0
+    },
+    {
+      "source": "strict",
+      "scene": "SlopeAscent",
+      "subject": "S014",
+      "model": "T-C-RC",
+      "max_abs_target_difference": 0.0
+    },
+    {
+      "source": "historical",
+      "scene": "SlopeAscent",
+      "subject": "S015",
+      "model": "T-C-RC",
+      "max_abs_target_difference": 0.0
+    },
+    {
+      "source": "historical",
+      "scene": "SlopeAscent",
+      "subject": "S015",
+      "model": "LSTM",
+      "max_abs_target_difference": 0.0
+    },
+    {
+      "source": "historical",
+      "scene": "SlopeAscent",
+      "subject": "S015",
+      "model": "LSTM-FT",
+      "max_abs_target_difference": 0.0
+    },
+    {
+      "source": "strict",
+      "scene": "SlopeAscent",
+      "subject": "S015",
+      "model": "T-C-RC",
+      "max_abs_target_difference": 0.0
+    },
+    {
+      "source": "historical",
+      "scene": "SlopeAscent",
+      "subject": "S016",
+      "model": "T-C-RC",
+      "max_abs_target_difference": 0.0
+    },
+    {
+      "source": "historical",
+      "scene": "SlopeAscent",
+      "subject": "S016",
+      "model": "LSTM",
+      "max_abs_target_difference": 0.0
+    },
+    {
+      "source": "historical",
+      "scene": "SlopeAscent",
+      "subject": "S016",
+      "model": "LSTM-FT",
+      "max_abs_target_difference": 0.0
+    },
+    {
+      "source": "strict",
+      "scene": "SlopeAscent",
+      "subject": "S016",
+      "model": "T-C-RC",
+      "max_abs_target_difference": 0.0
+    },
+    {
+      "source": "historical",
+      "scene": "SlopeAscent",
+      "subject": "S017",
+      "model": "T-C-RC",
+      "max_abs_target_difference": 0.0
+    },
+    {
+      "source": "historical",
+      "scene": "SlopeAscent",
+      "subject": "S017",
+      "model": "LSTM",
+      "max_abs_target_difference": 0.0
+    },
+    {
+      "source": "historical",
+      "scene": "SlopeAscent",
+      "subject": "S017",
+      "model": "LSTM-FT",
+      "max_abs_target_difference": 0.0
+    },
+    {
+      "source": "strict",
+      "scene": "SlopeAscent",
+      "subject": "S017",
+      "model": "T-C-RC",
+      "max_abs_target_difference": 0.0
+    },
+    {
+      "source": "historical",
+      "scene": "SlopeDescent",
+      "subject": "S014",
+      "model": "T-C-RC",
+      "max_abs_target_difference": 0.0
+    },
+    {
+      "source": "historical",
+      "scene": "SlopeDescent",
+      "subject": "S014",
+      "model": "LSTM",
+      "max_abs_target_difference": 0.0
+    },
+    {
+      "source": "historical",
+      "scene": "SlopeDescent",
+      "subject": "S014",
+      "model": "LSTM-FT",
+      "max_abs_target_difference": 0.0
+    },
+    {
+      "source": "strict",
+      "scene": "SlopeDescent",
+      "subject": "S014",
+      "model": "T-C-RC",
+      "max_abs_target_difference": 0.0
+    },
+    {
+      "source": "historical",
+      "scene": "SlopeDescent",
+      "subject": "S015",
+      "model": "T-C-RC",
+      "max_abs_target_difference": 0.0
+    },
+    {
+      "source": "historical",
+      "scene": "SlopeDescent",
+      "subject": "S015",
+      "model": "LSTM",
+      "max_abs_target_difference": 0.0
+    },
+    {
+      "source": "historical",
+      "scene": "SlopeDescent",
+      "subject": "S015",
+      "model": "LSTM-FT",
+      "max_abs_target_difference": 0.0
+    },
+    {
+      "source": "strict",
+      "scene": "SlopeDescent",
+      "subject": "S015",
+      "model": "T-C-RC",
+      "max_abs_target_difference": 0.0
+    },
+    {
+      "source": "historical",
+      "scene": "SlopeDescent",
+      "subject": "S016",
+      "model": "T-C-RC",
+      "max_abs_target_difference": 0.0
+    },
+    {
+      "source": "historical",
+      "scene": "SlopeDescent",
+      "subject": "S016",
+      "model": "LSTM",
+      "max_abs_target_difference": 0.0
+    },
+    {
+      "source": "historical",
+      "scene": "SlopeDescent",
+      "subject": "S016",
+      "model": "LSTM-FT",
+      "max_abs_target_difference": 0.0
+    },
+    {
+      "source": "strict",
+      "scene": "SlopeDescent",
+      "subject": "S016",
+      "model": "T-C-RC",
+      "max_abs_target_difference": 0.0
+    },
+    {
+      "source": "historical",
+      "scene": "SlopeDescent",
+      "subject": "S017",
+      "model": "T-C-RC",
+      "max_abs_target_difference": 0.0
+    },
+    {
+      "source": "historical",
+      "scene": "SlopeDescent",
+      "subject": "S017",
+      "model": "LSTM",
+      "max_abs_target_difference": 0.0
+    },
+    {
+      "source": "historical",
+      "scene": "SlopeDescent",
+      "subject": "S017",
+      "model": "LSTM-FT",
+      "max_abs_target_difference": 0.0
+    },
+    {
+      "source": "strict",
+      "scene": "SlopeDescent",
+      "subject": "S017",
+      "model": "T-C-RC",
+      "max_abs_target_difference": 0.0
+    },
+    {
+      "source": "historical",
+      "scene": "StairAscent",
+      "subject": "S014",
+      "model": "T-C-RC",
+      "max_abs_target_difference": 0.0
+    },
+    {
+      "source": "historical",
+      "scene": "StairAscent",
+      "subject": "S014",
+      "model": "LSTM",
+      "max_abs_target_difference": 0.0
+    },
+    {
+      "source": "historical",
+      "scene": "StairAscent",
+      "subject": "S014",
+      "model": "LSTM-FT",
+      "max_abs_target_difference": 0.0
+    },
+    {
+      "source": "strict",
+      "scene": "StairAscent",
+      "subject": "S014",
+      "model": "T-C-RC",
+      "max_abs_target_difference": 0.0
+    },
+    {
+      "source": "historical",
+      "scene": "StairAscent",
+      "subject": "S015",
+      "model": "T-C-RC",
+      "max_abs_target_difference": 0.0
+    },
+    {
+      "source": "historical",
+      "scene": "StairAscent",
+      "subject": "S015",
+      "model": "LSTM",
+      "max_abs_target_difference": 0.0
+    },
+    {
+      "source": "historical",
+      "scene": "StairAscent",
+      "subject": "S015",
+      "model": "LSTM-FT",
+      "max_abs_target_difference": 0.0
+    },
+    {
+      "source": "strict",
+      "scene": "StairAscent",
+      "subject": "S015",
+      "model": "T-C-RC",
+      "max_abs_target_difference": 0.0
+    },
+    {
+      "source": "historical",
+      "scene": "StairAscent",
+      "subject": "S016",
+      "model": "T-C-RC",
+      "max_abs_target_difference": 0.0
+    },
+    {
+      "source": "historical",
+      "scene": "StairAscent",
+      "subject": "S016",
+      "model": "LSTM",
+      "max_abs_target_difference": 0.0
+    },
+    {
+      "source": "historical",
+      "scene": "StairAscent",
+      "subject": "S016",
+      "model": "LSTM-FT",
+      "max_abs_target_difference": 0.0
+    },
+    {
+      "source": "strict",
+      "scene": "StairAscent",
+      "subject": "S016",
+      "model": "T-C-RC",
+      "max_abs_target_difference": 0.0
+    },
+    {
+      "source": "historical",
+      "scene": "StairAscent",
+      "subject": "S017",
+      "model": "T-C-RC",
+      "max_abs_target_difference": 0.0
+    },
+    {
+      "source": "historical",
+      "scene": "StairAscent",
+      "subject": "S017",
+      "model": "LSTM",
+      "max_abs_target_difference": 0.0
+    },
+    {
+      "source": "historical",
+      "scene": "StairAscent",
+      "subject": "S017",
+      "model": "LSTM-FT",
+      "max_abs_target_difference": 0.0
+    },
+    {
+      "source": "strict",
+      "scene": "StairAscent",
+      "subject": "S017",
+      "model": "T-C-RC",
+      "max_abs_target_difference": 0.0
+    },
+    {
+      "source": "historical",
+      "scene": "StairDescent",
+      "subject": "S014",
+      "model": "T-C-RC",
+      "max_abs_target_difference": 0.0
+    },
+    {
+      "source": "historical",
+      "scene": "StairDescent",
+      "subject": "S014",
+      "model": "LSTM",
+      "max_abs_target_difference": 0.0
+    },
+    {
+      "source": "historical",
+      "scene": "StairDescent",
+      "subject": "S014",
+      "model": "LSTM-FT",
+      "max_abs_target_difference": 0.0
+    },
+    {
+      "source": "strict",
+      "scene": "StairDescent",
+      "subject": "S014",
+      "model": "T-C-RC",
+      "max_abs_target_difference": 0.0
+    },
+    {
+      "source": "historical",
+      "scene": "StairDescent",
+      "subject": "S015",
+      "model": "T-C-RC",
+      "max_abs_target_difference": 0.0
+    },
+    {
+      "source": "historical",
+      "scene": "StairDescent",
+      "subject": "S015",
+      "model": "LSTM",
+      "max_abs_target_difference": 0.0
+    },
+    {
+      "source": "historical",
+      "scene": "StairDescent",
+      "subject": "S015",
+      "model": "LSTM-FT",
+      "max_abs_target_difference": 0.0
+    },
+    {
+      "source": "strict",
+      "scene": "StairDescent",
+      "subject": "S015",
+      "model": "T-C-RC",
+      "max_abs_target_difference": 0.0
+    },
+    {
+      "source": "historical",
+      "scene": "StairDescent",
+      "subject": "S016",
+      "model": "T-C-RC",
+      "max_abs_target_difference": 0.0
+    },
+    {
+      "source": "historical",
+      "scene": "StairDescent",
+      "subject": "S016",
+      "model": "LSTM",
+      "max_abs_target_difference": 0.0
+    },
+    {
+      "source": "historical",
+      "scene": "StairDescent",
+      "subject": "S016",
+      "model": "LSTM-FT",
+      "max_abs_target_difference": 0.0
+    },
+    {
+      "source": "strict",
+      "scene": "StairDescent",
+      "subject": "S016",
+      "model": "T-C-RC",
+      "max_abs_target_difference": 0.0
+    },
+    {
+      "source": "historical",
+      "scene": "StairDescent",
+      "subject": "S017",
+      "model": "T-C-RC",
+      "max_abs_target_difference": 0.0
+    },
+    {
+      "source": "historical",
+      "scene": "StairDescent",
+      "subject": "S017",
+      "model": "LSTM",
+      "max_abs_target_difference": 0.0
+    },
+    {
+      "source": "historical",
+      "scene": "StairDescent",
+      "subject": "S017",
+      "model": "LSTM-FT",
+      "max_abs_target_difference": 0.0
+    },
+    {
+      "source": "strict",
+      "scene": "StairDescent",
+      "subject": "S017",
+      "model": "T-C-RC",
+      "max_abs_target_difference": 0.0
+    }
+  ],
+  "reference_dir": "D:\\Projects\\Gait120\\results_final\\task3_to_6_aligned_full_with_rcfamily_n90",
+  "strict_dir": "D:\\Projects\\Gait120\\results_final\\strict_ctrc_trc_final_ap68p219_mu0p129155",
+  "aggregation": "equal-weight subject means within scene, then equal-weight mean across five scenes"
+}
